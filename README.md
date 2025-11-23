@@ -4,3 +4,6 @@
 <p>
     npm create vite@latest react-app-name
 </p>
+<p>
+    With the latest vite you can do npm install and npm run dev at app creation
+</p>
