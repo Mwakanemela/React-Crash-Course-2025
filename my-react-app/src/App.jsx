@@ -1,8 +1,8 @@
-import DataFetcher from "./DataFetcher";
+import StyledButton from "./StyledButton";
 
 // React Component
 function App() {
-    return <DataFetcher />
+    return <StyledButton />
 }
 
 export default App;
