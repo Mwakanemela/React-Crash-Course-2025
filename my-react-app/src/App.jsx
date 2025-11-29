@@ -1,8 +1,8 @@
-import Greeting from "./Greeting";
+import PersonalizedGreeting from "./PersonalizedGreeting";
 
 // React Component
 function App() {
-    return <Greeting name="React Developer"/>
+    return <PersonalizedGreeting />
 }
 
 export default App;
