@@ -1,8 +1,8 @@
-import StyledButton2 from "./StyleButton2";
+import ContextShowcase from "./ContextShowcase";
 
 // React Component
 function App() {
-    return <StyledButton2 />
+    return <ContextShowcase />
 }
 
 export default App;
