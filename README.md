@@ -18,3 +18,9 @@
 
 ## DataFetcher.jsx
 => This component demonstrates the use of useEffect hook for fetching data from an api
+
+## StyledButton.jsx
+=> A component that shows how you(I) can inline style with css
+
+### StyledButton2.jsx
+=> How to style using module.css which is very helpful when styling specific component and don't want css classes to cause conflicts
