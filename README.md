@@ -15,3 +15,6 @@
 
 ## PersonalizedGreeting.jsx
 => this component demonstrates use of use state hooks
+
+## DataFetcher.jsx
+=> This component demonstrates the use of useEffect hook for fetching data from an api

@@ -1,8 +1,8 @@
-import PersonalizedGreeting from "./PersonalizedGreeting";
+import DataFetcher from "./DataFetcher";
 
 // React Component
 function App() {
-    return <PersonalizedGreeting />
+    return <DataFetcher />
 }
 
 export default App;
