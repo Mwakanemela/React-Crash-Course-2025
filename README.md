@@ -7,3 +7,5 @@
 <p>
     With the latest vite you can do npm install and npm run dev at app creation
 </p>
+
+curly braces in jsx helps to use js expressions such as arithmetic expressions {1+1}, functions 

@@ -1,6 +1,8 @@
+import Greeting from "./Greeting";
+
 // React Component
 function App() {
-    return <h1>Hello World</h1>
+    return <Greeting name="React Developer"/>
 }
 
 export default App;
